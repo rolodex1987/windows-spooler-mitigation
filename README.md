@@ -50,7 +50,8 @@ Disabling the Print Spooler service on systems that do not require printing func
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/windows-spooler-mitigation.git
+git clone https://github.com/rolodex1987/windows-spooler-mitigation.git
+
 ```
 
 Navigate to the project directory:
