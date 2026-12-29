@@ -73,7 +73,7 @@ Set-ExecutionPolicy -Scope Process Bypass
 Execute the script:
 
 ```powershell
-.\Disable-Spooler.ps1
+.\disable-spooler.ps1
 ```
 
 ## Execution Workflow
